@@ -1,0 +1,33 @@
+../Core/Inc/RobotCore.h:36:5:EMAFilter::EMAFilter(float)	16	static
+../Core/Inc/RobotCore.h:38:11:float EMAFilter::updateEstimate(float)	16	static
+../Core/Inc/RobotCore.h:44:10:void EMAFilter::setEstimate(float)	16	static
+../Core/Inc/RobotCore.h:86:5:PotMotor::PotMotor(TIM_HandleTypeDef*, uint32_t, GPIO_TypeDef*, uint16_t, const float*, const int*, int, bool, int, float, float, float, int)	40	static
+../Core/Src/RobotCore.cpp:25:24:uint16_t adc_read_oversampled(uint8_t)	24	static
+../Core/Src/RobotCore.cpp:44:17:void RobotCore_USB_Receive_Callback(uint8_t*, uint32_t)	24	static
+../Core/Src/RobotCore.cpp:134:7:float wrapValue(float)	16	static
+../Core/Src/RobotCore.cpp:139:7:float wrapError(float)	16	static
+../Core/Src/RobotCore.cpp:144:7:float applyDeadzone(float, float)	16	static
+../Core/Src/RobotCore.cpp:150:7:float motorDegToSteps(float)	16	static
+../Core/Src/RobotCore.cpp:151:7:float outputToMotorDeg(float)	16	static
+../Core/Src/RobotCore.cpp:152:7:float zaOutputToMotorDeg(float)	16	static
+../Core/Src/RobotCore.cpp:153:7:float pitchDegToSteps(float)	24	static
+../Core/Src/RobotCore.cpp:160:7:float rollDegToSteps(float)	16	static
+../Core/Src/RobotCore.cpp:162:7:float m3OutputDegToContSteps(float)	16	static
+../Core/Src/RobotCore.cpp:166:7:float zaOutputDegToContSteps(float)	16	static
+../Core/Src/RobotCore.cpp:175:6:void DriveMotor(TIM_HandleTypeDef*, uint32_t, GPIO_TypeDef*, uint16_t, int)	32	static
+../Core/Src/RobotCore.cpp:184:6:void tcaSelect(uint8_t)	32	static
+../Core/Src/RobotCore.cpp:190:5:int readEncoderRaw(int)	40	static
+../Core/Src/RobotCore.cpp:199:5:int readEncoder(int)	24	static
+../Core/Src/RobotCore.cpp:216:6:void setLed(bool)	16	static
+../Core/Src/RobotCore.cpp:230:6:void PotMotor::init(int)	16	static
+../Core/Src/RobotCore.cpp:239:7:float PotMotor::adcToAngle(int)	40	static
+../Core/Src/RobotCore.cpp:258:6:void PotMotor::resetStall()	16	static
+../Core/Src/RobotCore.cpp:264:6:void PotMotor::updateTrajectory(float)	24	static
+../Core/Src/RobotCore.cpp:273:6:void PotMotor::update(float, float, int)	88	static
+../Core/Src/RobotCore.cpp:358:6:void RobotCore_Init()	16	static
+../Core/Src/RobotCore.cpp:396:6:void emergencyStopAll()	32	static
+../Core/Src/RobotCore.cpp:412:6:bool parseCommandPacket(uint8_t*, uint32_t, uint32_t*, uint32_t)	80	static
+../Core/Src/RobotCore.cpp:439:6:void RobotCore_ROSTask()	80	static
+../Core/Src/RobotCore.cpp:567:6:void RobotCore_PIDTask()	200	static
+../Core/Src/RobotCore.cpp:907:1:void __static_initialization_and_destruction_0()	40	static
+../Core/Src/RobotCore.cpp:907:1:cpp)	8	static
